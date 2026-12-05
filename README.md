@@ -1,12 +1,12 @@
-CallIdentify BD
+# CallIdentify BD
 
-Smart Caller ID and Unknown Number Identification System
+## Smart Caller ID and Unknown Number Identification System
 
-Project Description
+## Project Description
 
 CallIdentify BD is a Java-based Desktop Application designed to identify unknown phone numbers and help users recognize potential spam calls.
 
-Main Features
+## Main Features
 
 - Manual Phone Number Search
 - Unknown Number Identification
@@ -18,7 +18,7 @@ Main Features
 - Online Phone Number Validation API
 - Simulated Incoming Call Detection
 
-Technologies Used
+## Technologies Used
 
 - Java
 - Java Swing
@@ -27,6 +27,6 @@ Technologies Used
 - Online API
 - Maven
 
-Project Objective
+## Project Objective
 
 To help users identify unknown callers, recognize potential spam numbers, and make phone communication safer and more convenient.
